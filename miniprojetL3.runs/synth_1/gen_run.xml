@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1795470593" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/top_baxys.dcp">
+  <File Type="PA-TCL" Name="top_baxys.tcl"/>
+  <File Type="RDS-PROPCONSTRS" Name="top_baxys_drc_synth.rpt"/>
+  <File Type="REPORTS-TCL" Name="top_baxys_reports.tcl"/>
+  <File Type="RDS-RDS" Name="top_baxys.vds"/>
+  <File Type="RDS-UTIL" Name="top_baxys_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="top_baxys_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="top_baxys.dcp"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="top_baxys_timing_summary_synth.rpt"/>
+  <File Type="VDS-TIMING-PB" Name="top_baxys_timing_summary_synth.pb"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/ADXL362Ctrl.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/ADXL362Ctrl.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/ClkAcc.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/ClkAcc.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/SPI_If.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/SPI_If.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/pong_package.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/pong_package.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/switch_mgr.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/switch_mgr.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/button_mgr.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/button_mgr.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/aff_mgr_basys.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/aff_mgr_basys.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/ip_rotary.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/ip_rotary.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/accelero_mgr.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/accelero_mgr.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/decor.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/decor.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/pad.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/pad.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/bounce.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/bounce.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/ball.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/ball.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/brick.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/brick.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/objects.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/objects.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/display.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/display.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/game_mgr.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/game_mgr.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/mas_sla_mgr.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/mas_sla_mgr.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/game.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/game.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/VGA.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/VGA.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/Top_Basys.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/Top_Basys.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/aff_mgr_nexys.vhd">
+      <FileInfo>
+        <Attr Name="UserDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/aff_mgr_nexys.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/Top_Nexys.vhd">
+      <FileInfo>
+        <Attr Name="UserDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/Top_Nexys.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Console_Complete/ClkDiv.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/3EE100_TP0/3EE100_TP0/3EE100_TP0.srcs/sources_1/imports/Console_Complete/ClkDiv.vhd"/>
+        <Attr Name="ImportTime" Val="1791108025"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/VHDL/rotary.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/rotary.vhd"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/move.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/MiniProjet_BPMS/MiniProjet_BPMS.srcs/sources_1/new/move.vhd"/>
+        <Attr Name="ImportTime" Val="1792321482"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Brick_Color.srcs/constrs_1/imports/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/VGA.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Tache 1 Controleur VGA/Brick_Color/Brick_Color.srcs/constrs_1/imports/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/VHDL/VGA.vhd"/>
+        <Attr Name="ImportTime" Val="1791931850"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Brick_Color.srcs/sources_1/new/Moving_Colors.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Tache 1 Controleur VGA/Brick_Color/Brick_Color.srcs/sources_1/new/Moving_Colors.vhd"/>
+        <Attr Name="ImportTime" Val="1795198570"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/mode.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/MiniProjet_BPMS/MiniProjet_BPMS.srcs/sources_1/new/mode.vhd"/>
+        <Attr Name="ImportTime" Val="1795208304"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="top_baxys"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/XDC/Console_Basys.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/XDC/Console_Basys.xdc"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/constrs_1/imports/XDC/Console_Nexys.xdc">
+      <FileInfo>
+        <Attr Name="UserDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/Sources_Debut_TP_2021/Sources_Debut_TP_2021/XDC/Console_Nexys.xdc"/>
+        <Attr Name="ImportTime" Val="1791837758"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/top_baxys.dcp">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="C:/Users/Snakd/OneDrive/Bureau/Mini Projet L3/MiniProjet_BPMS/MiniProjet_BPMS.srcs/utils_1/imports/synth_1/top_baxys.dcp"/>
+        <Attr Name="ImportTime" Val="1792321482"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2023"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>

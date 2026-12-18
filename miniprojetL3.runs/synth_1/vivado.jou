@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Mon Nov 23 22:49:56 2026
+# Process ID: 7384
+# Current directory: E:/Vrai MiniProjetL3/miniprojetL3/miniprojetL3.runs/synth_1
+# Command line: vivado.exe -log top_baxys.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_baxys.tcl
+# Log file: E:/Vrai MiniProjetL3/miniprojetL3/miniprojetL3.runs/synth_1/top_baxys.vds
+# Journal file: E:/Vrai MiniProjetL3/miniprojetL3/miniprojetL3.runs/synth_1\vivado.jou
+# Running On: StrongShyno, OS: Windows, CPU Frequency: 3593 MHz, CPU Physical cores: 16, Host memory: 34266 MB
+#-----------------------------------------------------------
+source top_baxys.tcl -notrace
