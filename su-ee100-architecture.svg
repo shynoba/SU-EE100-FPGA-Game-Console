@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="550" viewBox="0 0 1080 550" role="img" aria-labelledby="title desc">
+  <title id="title">SU-EE100 / FPGA Game Console Architecture</title>
+  <desc id="desc">Simplified functional architecture of the SU-EE100 game console, showing the input interfaces, clock divider, game logic, object logic, VGA controller, and display outputs.</desc>
+  <defs>
+    <style>
+      text {font-family:'DejaVu Sans',Arial,sans-serif;fill:#0f172a;font-size:13px;text-anchor:middle}
+      .heading {font-size:23px;font-weight:600;fill:#172554;letter-spacing:0.6px}
+      .sub {font-size:12px;fill:#475569}
+      .group {font-size:13px;fill:#172554;font-weight:600;letter-spacing:0.8px}
+      .edge-label {font-size:11px;fill:#475569;stroke:none}
+      .node {stroke-width:1.2;rx:8}
+      .wire {fill:none;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
+      .purple {stroke:#8b5cf6;marker-end:url(#purple)}
+      .blue {stroke:#2563eb;marker-end:url(#blue)}
+      .teal {stroke:#0d9488;marker-end:url(#teal)}
+      .gray {stroke:#64748b;marker-end:url(#gray)}
+    </style>
+    <marker id="purple" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7Z" fill="#8b5cf6"/></marker>
+    <marker id="blue" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7Z" fill="#2563eb"/></marker>
+    <marker id="teal" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7Z" fill="#0d9488"/></marker>
+    <marker id="gray" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L7 3.5 L0 7Z" fill="#64748b"/></marker>
+  </defs>
+  <rect width="1080" height="550" fill="#f8fafc"/>
+  <text class="heading" x="540" y="38">SU-EE100 / FPGA GAME CONSOLE ARCHITECTURE</text>
+  <text class="sub" x="540" y="61">VHDL · Vivado · Pong / Breakout</text>
+  <rect x="196" y="82" width="684" height="424" rx="13" fill="#eff6ff" stroke="#93c5fd"/>
+  <text class="group" x="538" y="106">ARTIX-7 FPGA · BASYS 3 / NEXYS 4</text>
+  <text class="group" x="103" y="105">INPUTS</text>
+  <text class="group" x="980" y="105">OUTPUTS</text>
+
+  <!-- Physical interfaces -->
+  <g fill="#ede9fe" stroke="#8b5cf6">
+    <rect class="node" x="30" y="142" width="146" height="44"/>
+    <rect class="node" x="30" y="208" width="146" height="44"/>
+    <rect class="node" x="30" y="282" width="146" height="44"/>
+    <rect class="node" x="30" y="350" width="146" height="44"/>
+  </g>
+  <rect class="node" x="30" y="442" width="146" height="44" fill="#e2e8f0" stroke="#64748b"/>
+  <text x="103" y="168">Push buttons</text>
+  <text x="103" y="234">Switches</text>
+  <text x="103" y="308">Rotary encoder</text>
+  <text x="103" y="376">Accelerometer</text>
+  <text x="103" y="468">100 MHz clock</text>
+
+  <!-- Interface modules -->
+  <g fill="#ede9fe" stroke="#8b5cf6">
+    <rect class="node" x="218" y="142" width="160" height="44"/>
+    <rect class="node" x="218" y="208" width="160" height="44"/>
+    <rect class="node" x="218" y="282" width="160" height="44"/>
+    <rect class="node" x="218" y="350" width="160" height="44"/>
+  </g>
+  <rect class="node" x="218" y="442" width="160" height="44" fill="#e2e8f0" stroke="#64748b"/>
+  <text x="298" y="168">Button control</text>
+  <text x="298" y="234">Switch control</text>
+  <text x="298" y="308">IP Rotary</text>
+  <text x="298" y="376">Accelerometer logic</text>
+  <text x="298" y="468">Clock divider</text>
+
+  <!-- Game and video modules -->
+  <rect class="node" x="480" y="151" width="154" height="66" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="557" y="179" font-weight="600">IP Game</text>
+  <text class="sub" x="557" y="197">Game control</text>
+  <rect class="node" x="480" y="321" width="154" height="66" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="557" y="349" font-weight="600">IP Objects</text>
+  <text class="sub" x="557" y="367">Ball · paddles · bricks</text>
+  <rect class="node" x="742" y="246" width="116" height="66" fill="#ccfbf1" stroke="#0d9488"/>
+  <text x="800" y="274" font-weight="600">IP VGA</text>
+  <text class="sub" x="800" y="292">Video timing</text>
+  <rect class="node" x="742" y="131" width="116" height="44" fill="#e2e8f0" stroke="#64748b"/>
+  <text x="800" y="157" font-size="12">Display control</text>
+
+  <!-- Output interfaces -->
+  <rect class="node" x="918" y="131" width="130" height="44" fill="#e2e8f0" stroke="#64748b"/>
+  <text x="983" y="157">7-segment display</text>
+  <rect class="node" x="918" y="191" width="130" height="38" fill="#e2e8f0" stroke="#64748b"/>
+  <text x="983" y="215">LEDs</text>
+  <rect class="node" x="918" y="246" width="130" height="66" fill="#ccfbf1" stroke="#0d9488"/>
+  <text x="983" y="282" font-weight="600">VGA monitor</text>
+
+  <!-- Input wires -->
+  <g class="wire purple">
+    <path d="M176 164 H218"/><path d="M176 230 H218"/><path d="M176 304 H218"/><path d="M176 372 H218"/>
+    <path d="M378 164 H480"/>
+    <path d="M378 230 H432 V200 H480"/>
+    <path d="M378 230 H414 V337 H480"/>
+    <path d="M378 304 H447 V354 H480"/>
+    <path d="M378 372 H480"/>
+  </g>
+  <path class="wire gray" d="M176 464 H218"/>
+  <path class="wire gray" d="M378 464 H800 V312"/>
+  <text class="edge-label" x="585" y="456">25 MHz pixel clock</text>
+
+  <!-- Reciprocal game / object links -->
+  <path class="wire blue" d="M530 217 V321"/>
+  <path class="wire blue" d="M585 321 V217"/>
+  <text class="edge-label" x="519" y="267" transform="rotate(-90 519 267)">Commands</text>
+  <text class="edge-label" x="599" y="267" transform="rotate(-90 599 267)">Object state</text>
+
+  <!-- Video links: IP Game is the source of pixel colors -->
+  <path class="wire teal" d="M634 193 H714 V259 H742"/>
+  <text class="edge-label" x="667" y="187">RGB</text>
+  <path class="wire teal" d="M742 282 H680 V209 H634"/>
+  <text class="edge-label" x="711" y="276">Video state</text>
+  <path class="wire teal" d="M742 302 H700 V354 H634"/>
+  <text class="edge-label" x="700" y="373">Pixel / frame</text>
+  <path class="wire teal" d="M858 279 H918"/>
+
+  <!-- Game status and user information -->
+  <path class="wire gray" d="M634 165 H686 V153 H742"/>
+  <path class="wire gray" d="M858 153 H918"/>
+  <path class="wire gray" d="M634 177 H663 V119 H896 V210 H918"/>
+
+  <!-- Minimal legend -->
+  <g transform="translate(0 526)">
+    <path d="M205 0 H235" stroke="#8b5cf6" stroke-width="2"/><text class="sub" x="244" y="4" style="text-anchor:start">User input</text>
+    <path d="M374 0 H404" stroke="#2563eb" stroke-width="2"/><text class="sub" x="413" y="4" style="text-anchor:start">Game logic</text>
+    <path d="M542 0 H572" stroke="#0d9488" stroke-width="2"/><text class="sub" x="581" y="4" style="text-anchor:start">Video signals</text>
+    <path d="M730 0 H760" stroke="#64748b" stroke-width="2"/><text class="sub" x="769" y="4" style="text-anchor:start">Clock / status</text>
+  </g>
+</svg>
